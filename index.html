@@ -1,0 +1,718 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Paul — Aspiring Software Engineer</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Google Fonts: Syne (display) + DM Sans (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ============================================
+       SCROLL PROGRESS BAR
+       Thin line at the very top that fills as you scroll
+  =============================================== -->
+  <div id="progress-bar"></div>
+
+  <!-- ============================================
+       STICKY NAVBAR
+       Stays at the top while scrolling
+  =============================================== -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <!-- Logo / Name brand -->
+      <a href="#hero" class="nav-logo">Paul<span class="dot">.</span></a>
+
+      <!-- Desktop navigation links -->
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about"      class="nav-link">About</a></li>
+        <li><a href="#skills"     class="nav-link">Skills</a></li>
+        <li><a href="#projects"   class="nav-link">Projects</a></li>
+        <li><a href="#achievements" class="nav-link">Achievements</a></li>
+        <li><a href="#learning"   class="nav-link">Learning</a></li>
+        <li><a href="#contact"    class="nav-link">Contact</a></li>
+      </ul>
+
+      <!-- Hamburger button for mobile -->
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ============================================
+       HERO SECTION
+       First thing visitors see — name, title, CTA
+  =============================================== -->
+  <section id="hero">
+    <!-- Subtle animated background grid -->
+    <div class="hero-bg-grid"></div>
+    <!-- Glowing orbs for atmosphere -->
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+
+    <div class="hero-content">
+      <!-- Greeting tag -->
+      <p class="hero-greeting fade-up">Hello, I'm</p>
+
+      <!-- Main name heading -->
+      <h1 class="hero-name fade-up delay-1">Paul<span class="dot">.</span></h1>
+
+      <!-- Animated typing effect container -->
+      <div class="hero-typing-wrap fade-up delay-2">
+        <span class="typing-prefix">I'm a </span>
+        <span id="typed-text" class="typed-text"></span>
+        <span class="cursor">|</span>
+      </div>
+
+      <!-- Short intro paragraph -->
+      <p class="hero-intro fade-up delay-3">
+        Passionate about building beautiful interfaces, writing clean code, 
+        and growing every single day as a developer.
+      </p>
+
+      <!-- Call-to-action buttons -->
+      <div class="hero-btns fade-up delay-4">
+        <a href="#projects" class="btn btn-primary">View My Work</a>
+        <a href="#contact"  class="btn btn-outline">Get In Touch</a>
+      </div>
+
+      <!-- Scroll indicator arrow -->
+      <div class="scroll-indicator fade-up delay-5">
+        <span>Scroll down</span>
+        <div class="scroll-arrow"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       ABOUT SECTION
+       Who Paul is — passion, background, goals
+  =============================================== -->
+  <section id="about" class="section">
+    <div class="container">
+      <!-- Section heading -->
+      <div class="section-header reveal">
+        <span class="section-tag">01 — About</span>
+        <h2 class="section-title">Who I Am</h2>
+      </div>
+
+      <div class="about-grid">
+        <!-- Left: avatar / visual card -->
+        <div class="about-visual reveal">
+          <div class="about-card glass">
+            <!-- Initials avatar -->
+            <div class="avatar-circle">P</div>
+            <h3>Paul</h3>
+            <p class="about-subtitle">Aspiring Software Engineer<br/>& Frontend Developer</p>
+            <!-- Quick stats -->
+            <div class="about-stats">
+              <div class="stat">
+                <span class="stat-num">4+</span>
+                <span class="stat-label">Projects</span>
+              </div>
+              <div class="stat">
+                <span class="stat-num">4</span>
+                <span class="stat-label">Trinity Grades</span>
+              </div>
+              <div class="stat">
+                <span class="stat-num">4</span>
+                <span class="stat-label">Tournament Wins</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: text content -->
+        <div class="about-text reveal delay-1">
+          <p class="about-para">
+            I'm a passionate beginner frontend developer dedicated to turning ideas into 
+            real digital experiences. I believe clean code is an art form — something 
+            worth practising with the same dedication I bring to everything else in life.
+          </p>
+          <p class="about-para">
+            Beyond the screen, I'm a <strong>competitive football player</strong> — 
+            I've won <strong>2 major school tournaments</strong> and <strong>2 local 
+            tournaments</strong>, which taught me that teamwork, discipline, and 
+            consistency are the real secrets to success, on the field or in code.
+          </p>
+          <p class="about-para">
+            I also completed <strong>4 Trinity keyboard grades with Distinction</strong>, 
+            which proves I can commit to long-term mastery and perform under pressure — 
+            exactly the mindset I bring to software engineering.
+          </p>
+          <p class="about-para">
+            My goal is to become a skilled software engineer who builds products that 
+            people genuinely love using. I'm just getting started — and I'm all in.
+          </p>
+
+          <!-- Trait badges -->
+          <div class="trait-badges">
+            <span class="badge">Disciplined</span>
+            <span class="badge">Creative</span>
+            <span class="badge">Team Player</span>
+            <span class="badge">Consistent</span>
+            <span class="badge">Detail-Oriented</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       SKILLS SECTION
+       Technical skills displayed in modern cards
+  =============================================== -->
+  <section id="skills" class="section section-alt">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">02 — Skills</span>
+        <h2 class="section-title">What I Work With</h2>
+      </div>
+
+      <!-- Languages Category -->
+      <div class="skill-category reveal">
+        <h3 class="skill-cat-title">Languages</h3>
+        <div class="skills-grid">
+
+          <div class="skill-card glass">
+            <!-- SVG icon for HTML -->
+            <div class="skill-icon html-icon">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M1.5 0h21l-1.91 21.563L11.977 24l-8.564-2.438L1.5 0zm7.031 9.75l-.232-2.718 10.059.003.23-2.622L5.412 4.41l.698 8.01h9.126l-.326 3.426-2.91.804-2.955-.81-.188-2.11H6.248l.33 4.171L12 19.351l5.379-1.443.744-8.157H8.531z"/></svg>
+            </div>
+            <span class="skill-name">HTML5</span>
+            <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+          </div>
+
+          <div class="skill-card glass">
+            <div class="skill-icon css-icon">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M1.5 0h21l-1.91 21.563L11.977 24l-8.565-2.438L1.5 0zm17.09 4.413L5.41 4.41l.213 2.622 10.125.002-.255 2.716h-6.64l.24 2.573h6.182l-.366 3.523-2.91.804-2.956-.81-.188-2.11h-2.61l.29 3.855L12 19.288l5.373-1.53L18.59 4.413z"/></svg>
+            </div>
+            <span class="skill-name">CSS3</span>
+            <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+          </div>
+
+          <div class="skill-card glass">
+            <div class="skill-icon js-icon">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M0 0h24v24H0V0zm22.034 18.276c-.175-1.095-.888-2.015-3.003-2.873-.736-.345-1.554-.585-1.797-1.14-.091-.33-.105-.51-.046-.705.15-.646.915-.84 1.515-.66.39.12.75.42.976.9 1.034-.676 1.034-.676 1.755-1.125-.27-.42-.404-.601-.586-.78-.63-.705-1.469-1.065-2.834-1.034l-.705.089c-.676.165-1.32.525-1.71 1.005-1.14 1.291-.811 3.541.569 4.471 1.365 1.02 3.361 1.244 3.616 2.205.24 1.17-.87 1.545-1.966 1.41-.811-.18-1.26-.586-1.755-1.336l-1.83 1.051c.21.48.45.689.81 1.109 1.74 1.756 6.09 1.666 6.871-1.004.029-.09.24-.705.074-1.65l.046.067zm-8.983-7.245h-2.248c0 1.938-.009 3.864-.009 5.805 0 1.232.063 2.363-.138 2.711-.33.689-1.18.601-1.566.48-.396-.196-.597-.466-.83-.855-.063-.105-.11-.196-.127-.196l-1.825 1.125c.305.63.75 1.172 1.324 1.517.855.51 2.004.675 3.207.405.783-.226 1.458-.691 1.811-1.411.51-.93.402-2.07.397-3.346.012-2.054 0-4.109 0-6.179l.004-.056z"/></svg>
+            </div>
+            <span class="skill-name">JavaScript</span>
+            <div class="skill-bar"><div class="skill-fill" data-width="60"></div></div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Frontend Category -->
+      <div class="skill-category reveal delay-1">
+        <h3 class="skill-cat-title">Frontend</h3>
+        <div class="skills-grid">
+
+          <div class="skill-card glass">
+            <div class="skill-icon react-icon">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M14.23 12.004a2.236 2.236 0 0 1-2.235 2.236 2.236 2.236 0 0 1-2.236-2.236 2.236 2.236 0 0 1 2.235-2.236 2.236 2.236 0 0 1 2.236 2.236zm2.648-10.69c-1.346 0-3.107.96-4.888 2.622-1.78-1.653-3.542-2.602-4.887-2.602-.41 0-.783.093-1.106.278-1.375.793-1.683 3.264-.973 6.365C1.98 8.917 0 10.42 0 12.004c0 1.59 1.99 3.097 5.043 4.03-.704 3.113-.39 5.588.988 6.38.32.187.69.275 1.102.275 1.345 0 3.107-.96 4.888-2.624 1.78 1.654 3.542 2.603 4.887 2.603.41 0 .783-.09 1.106-.275 1.374-.792 1.683-3.263.973-6.365C22.02 15.096 24 13.59 24 12.004c0-1.59-1.99-3.097-5.043-4.032.704-3.11.39-5.587-.988-6.38a2.167 2.167 0 0 0-1.096-.278zm-.005 1.09c.347 0 .585.07.737.187 1.02.595 1.455 2.738.9 5.547-.2.96-.544 1.984-.952 2.99-.49-.49-1.004-.97-1.524-1.42a24.523 24.523 0 0 0-.894-3.02c.49-1.01.996-1.94 1.5-2.69.327-.49.693-.9 1.023-1.14.12-.084.284-.157.21.006zM12 8.1c.74 0 1.477.034 2.202.093.406.582.802 1.203 1.183 1.86.372.64.71 1.29 1.018 1.946-.308.655-.646 1.31-1.013 1.95-.38.66-.773 1.288-1.18 1.87a25.64 25.64 0 0 1-4.412.005 26.64 26.64 0 0 1-1.183-1.86c-.372-.64-.71-1.29-1.018-1.946.303-.657.646-1.313 1.013-1.954.38-.66.773-1.286 1.18-1.868A25.172 25.172 0 0 1 12 8.098zm-3.635.254c-.24.377-.48.763-.704 1.16-.225.39-.435.782-.635 1.174-.265-.656-.49-1.31-.676-1.947.64-.15 1.315-.283 2.015-.386zm7.26 0c.695.103 1.365.23 2.006.387-.18.632-.405 1.282-.66 1.933a25.952 25.952 0 0 0-1.345-2.32zm3.063.675c.484.15.944.317 1.375.498 1.732.74 2.852 1.708 2.852 2.476-.005.768-1.125 1.74-2.857 2.475-.42.18-.88.342-1.355.493a23.966 23.966 0 0 0-1.24-2.975 24.667 24.667 0 0 0 1.225-2.967zm-14.) 0c.406 1.02.868 2.01 1.39 2.967a23.97 23.97 0 0 0-1.235 2.975 17.124 17.124 0 0 1-1.38-.493C3.105 13.75 1.98 12.813 1.98 12c0-.767 1.125-1.74 2.856-2.474.42-.18.88-.342 1.355-.494zm14.484 6.02c.17.755.254 1.47.254 2.13 0 2.41-1.062 3.932-2.39 3.932-1.33 0-2.39-1.526-2.39-3.938 0-.653.082-1.362.245-2.108a25.19 25.19 0 0 0 2.282 2.282 25.284 25.284 0 0 0 2-.298zm-11.045.002c.654.103 1.315.185 1.995.24.693 1.04 1.428 2.012 2.19 2.9-.496.52-.99.977-1.476 1.368-.635.506-1.247.854-1.77 1.025-.322.09-.572.12-.744.018-1.02-.595-1.452-2.738-.895-5.55zm4.08.116c.718.045 1.432.056 2.138.035a24.61 24.61 0 0 1-1.07 1.543 24.624 24.624 0 0 1-1.068-1.578z"/></svg>
+            </div>
+            <span class="skill-name">React <small>(Learning)</small></span>
+            <div class="skill-bar"><div class="skill-fill" data-width="25"></div></div>
+          </div>
+
+          <div class="skill-card glass">
+            <div class="skill-icon design-icon">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.477 2 12s4.477 10 10 10 10-4.477 10-10S17.523 2 12 2zm0 18c-4.418 0-8-3.582-8-8s3.582-8 8-8 8 3.582 8 8-3.582 8-8 8zm-1-13h2v6h-2zm0 8h2v2h-2z"/></svg>
+            </div>
+            <span class="skill-name">Responsive Design</span>
+            <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+          </div>
+
+          <div class="skill-card glass">
+            <div class="skill-icon ui-icon">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            </div>
+            <span class="skill-name">UI/UX Design</span>
+            <div class="skill-bar"><div class="skill-fill" data-width="40"></div></div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Tools Category -->
+      <div class="skill-category reveal delay-2">
+        <h3 class="skill-cat-title">Tools</h3>
+        <div class="skills-grid">
+
+          <div class="skill-card glass">
+            <div class="skill-icon git-icon">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+            </div>
+            <span class="skill-name">GitHub</span>
+            <div class="skill-bar"><div class="skill-fill" data-width="65"></div></div>
+          </div>
+
+          <div class="skill-card glass">
+            <div class="skill-icon vscode-icon">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.15 2.587L18.21.21a1.494 1.494 0 0 0-1.705.29l-9.46 8.63-4.12-3.128a.999.999 0 0 0-1.276.057L.327 7.261A1 1 0 0 0 .326 8.74L3.899 12 .326 15.26a1 1 0 0 0 .001 1.479L1.65 17.94a.999.999 0 0 0 1.276.057l4.12-3.128 9.46 8.63a1.492 1.492 0 0 0 1.704.29l4.942-2.377A1.5 1.5 0 0 0 24 19.06V4.94a1.5 1.5 0 0 0-.85-1.353zm-5.146 14.861L10.826 12l7.178-5.448v10.896z"/></svg>
+            </div>
+            <span class="skill-name">VS Code</span>
+            <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+          </div>
+
+          <div class="skill-card glass">
+            <div class="skill-icon figma-icon">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M15.852 8.981h-4.588V0h4.588c2.476 0 4.49 2.014 4.49 4.49s-2.014 4.491-4.49 4.491zM12.735 7.51h3.117c1.665 0 3.019-1.355 3.019-3.019s-1.355-3.019-3.019-3.019h-3.117V7.51zm0 1.471H8.148c-2.476 0-4.49-2.015-4.49-4.491S5.672 0 8.148 0h4.588v8.981zm-4.587-7.51c-1.665 0-3.019 1.355-3.019 3.019s1.354 3.02 3.019 3.02h3.117V1.471H8.148zm4.587 15.019H8.148c-2.476 0-4.49-2.014-4.49-4.49s2.014-4.49 4.49-4.49h4.588v8.98zM8.148 8.981c-1.665 0-3.019 1.355-3.019 3.019s1.355 3.019 3.019 3.019h3.117V8.981H8.148zM8.172 24c-2.489 0-4.515-2.014-4.515-4.49s2.026-4.49 4.515-4.49c2.489 0 4.515 2.014 4.515 4.49S10.661 24 8.172 24zm0-7.51c-1.665 0-3.019 1.355-3.019 3.019s1.354 3.019 3.019 3.019 3.019-1.355 3.019-3.019-1.354-3.019-3.019-3.019zm7.704 7.51c-2.476 0-4.49-2.014-4.49-4.49s2.014-4.49 4.49-4.49h.002c2.476 0 4.49 2.014 4.49 4.49s-2.014 4.49-4.492 4.49zm0-7.51c-1.665 0-3.019 1.355-3.019 3.019s1.354 3.019 3.019 3.019c1.665 0 3.019-1.355 3.019-3.019s-1.354-3.019-3.019-3.019z"/></svg>
+            </div>
+            <span class="skill-name">Figma <small>(Learning)</small></span>
+            <div class="skill-bar"><div class="skill-fill" data-width="30"></div></div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============================================
+       PROJECTS SECTION
+       Showcase of beginner projects with cards
+  =============================================== -->
+  <section id="projects" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">03 — Projects</span>
+        <h2 class="section-title">What I've Built</h2>
+      </div>
+
+      <div class="projects-grid">
+
+        <!-- Project Card 1: Portfolio Website -->
+        <div class="project-card glass reveal">
+          <div class="project-img">
+            <!-- Decorative SVG placeholder image -->
+            <svg viewBox="0 0 400 200" xmlns="http://www.w3.org/2000/svg">
+              <rect width="400" height="200" fill="#0d1117"/>
+              <rect x="20" y="20" width="360" height="30" rx="4" fill="#1a1f2e"/>
+              <rect x="20" y="65" width="180" height="15" rx="3" fill="#1e3a5f"/>
+              <rect x="20" y="90" width="240" height="15" rx="3" fill="#1a2a40"/>
+              <rect x="20" y="115" width="200" height="15" rx="3" fill="#1a2a40"/>
+              <rect x="260" y="60" width="120" height="120" rx="8" fill="#1e3a5f"/>
+              <circle cx="320" cy="120" r="30" fill="#0b2545"/>
+              <text x="307" y="127" font-size="18" fill="#4fc3f7" font-family="monospace">P</text>
+            </svg>
+          </div>
+          <div class="project-info">
+            <div class="project-top">
+              <h3 class="project-title">Portfolio Website</h3>
+              <span class="project-status live">Live</span>
+            </div>
+            <p class="project-desc">
+              My personal developer portfolio — built from scratch with HTML, CSS & 
+              JavaScript. Features smooth animations, responsive design, and a dark modern UI.
+            </p>
+            <div class="tech-stack">
+              <span class="tech-tag">HTML</span>
+              <span class="tech-tag">CSS</span>
+              <span class="tech-tag">JavaScript</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="btn btn-sm btn-outline">
+                <svg viewBox="0 0 24 24" fill="currentColor" width="14" height="14"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+                GitHub
+              </a>
+              <a href="#" class="btn btn-sm btn-primary">Live Demo →</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project Card 2: Todo App -->
+        <div class="project-card glass reveal delay-1">
+          <div class="project-img">
+            <svg viewBox="0 0 400 200" xmlns="http://www.w3.org/2000/svg">
+              <rect width="400" height="200" fill="#0d1117"/>
+              <rect x="40" y="30" width="320" height="140" rx="8" fill="#1a1f2e"/>
+              <rect x="60" y="55" width="200" height="18" rx="4" fill="#1e3a5f"/>
+              <circle cx="55" cy="90" r="8" fill="none" stroke="#4fc3f7" stroke-width="2"/>
+              <rect x="75" y="83" width="180" height="14" rx="3" fill="#1a2a40"/>
+              <circle cx="55" cy="120" r="8" fill="#4fc3f7"/>
+              <path d="M50 120 l4 4 8-8" stroke="#0d1117" stroke-width="2" fill="none"/>
+              <rect x="75" y="113" width="140" height="14" rx="3" fill="#1a2a40"/>
+              <circle cx="55" cy="150" r="8" fill="none" stroke="#4fc3f7" stroke-width="2"/>
+              <rect x="75" y="143" width="160" height="14" rx="3" fill="#1a2a40"/>
+            </svg>
+          </div>
+          <div class="project-info">
+            <div class="project-top">
+              <h3 class="project-title">Todo App</h3>
+              <span class="project-status wip">In Progress</span>
+            </div>
+            <p class="project-desc">
+              A clean task management app with add, delete, and complete functionality. 
+              Practised DOM manipulation and localStorage for data persistence.
+            </p>
+            <div class="tech-stack">
+              <span class="tech-tag">HTML</span>
+              <span class="tech-tag">CSS</span>
+              <span class="tech-tag">JavaScript</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="btn btn-sm btn-outline">
+                <svg viewBox="0 0 24 24" fill="currentColor" width="14" height="14"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+                GitHub
+              </a>
+              <a href="#" class="btn btn-sm btn-primary">Live Demo →</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project Card 3: Calculator -->
+        <div class="project-card glass reveal delay-2">
+          <div class="project-img">
+            <svg viewBox="0 0 400 200" xmlns="http://www.w3.org/2000/svg">
+              <rect width="400" height="200" fill="#0d1117"/>
+              <rect x="130" y="20" width="140" height="160" rx="12" fill="#1a1f2e"/>
+              <rect x="142" y="32" width="116" height="35" rx="6" fill="#0b1929"/>
+              <text x="248" y="57" font-size="20" fill="#4fc3f7" font-family="monospace" text-anchor="end">42</text>
+              <rect x="142" y="78" width="26" height="22" rx="4" fill="#1e3a5f"/><text x="155" y="94" font-size="12" fill="#ccc" text-anchor="middle">7</text>
+              <rect x="174" y="78" width="26" height="22" rx="4" fill="#1e3a5f"/><text x="187" y="94" font-size="12" fill="#ccc" text-anchor="middle">8</text>
+              <rect x="206" y="78" width="26" height="22" rx="4" fill="#1e3a5f"/><text x="219" y="94" font-size="12" fill="#ccc" text-anchor="middle">9</text>
+              <rect x="238" y="78" width="20" height="22" rx="4" fill="#4fc3f7"/><text x="248" y="94" font-size="12" fill="#fff" text-anchor="middle">+</text>
+              <rect x="142" y="108" width="26" height="22" rx="4" fill="#1e3a5f"/><text x="155" y="124" font-size="12" fill="#ccc" text-anchor="middle">4</text>
+              <rect x="174" y="108" width="26" height="22" rx="4" fill="#1e3a5f"/><text x="187" y="124" font-size="12" fill="#ccc" text-anchor="middle">5</text>
+              <rect x="206" y="108" width="26" height="22" rx="4" fill="#1e3a5f"/><text x="219" y="124" font-size="12" fill="#ccc" text-anchor="middle">6</text>
+              <rect x="238" y="108" width="20" height="22" rx="4" fill="#1e3a5f"/><text x="248" y="124" font-size="12" fill="#ccc" text-anchor="middle">−</text>
+              <rect x="142" y="148" width="116" height="22" rx="4" fill="#4fc3f7"/><text x="200" y="164" font-size="12" fill="#fff" text-anchor="middle">=</text>
+            </svg>
+          </div>
+          <div class="project-info">
+            <div class="project-top">
+              <h3 class="project-title">Calculator App</h3>
+              <span class="project-status live">Live</span>
+            </div>
+            <p class="project-desc">
+              A fully functional calculator with clean UI and keyboard support. 
+              Built to practise JavaScript logic, events, and clean CSS layout.
+            </p>
+            <div class="tech-stack">
+              <span class="tech-tag">HTML</span>
+              <span class="tech-tag">CSS</span>
+              <span class="tech-tag">JavaScript</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="btn btn-sm btn-outline">
+                <svg viewBox="0 0 24 24" fill="currentColor" width="14" height="14"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+                GitHub
+              </a>
+              <a href="#" class="btn btn-sm btn-primary">Live Demo →</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project Card 4: Weather App -->
+        <div class="project-card glass reveal delay-3">
+          <div class="project-img">
+            <svg viewBox="0 0 400 200" xmlns="http://www.w3.org/2000/svg">
+              <rect width="400" height="200" fill="#0b1929"/>
+              <circle cx="200" cy="80" r="40" fill="#1e3a5f" opacity="0.5"/>
+              <circle cx="200" cy="75" r="30" fill="#facc15" opacity="0.8"/>
+              <ellipse cx="160" cy="130" rx="50" ry="25" fill="#1a2a40"/>
+              <ellipse cx="220" cy="140" rx="70" ry="30" fill="#1e3a5f"/>
+              <text x="200" y="185" font-size="14" fill="#4fc3f7" text-anchor="middle" font-family="monospace">22°C — Sunny</text>
+            </svg>
+          </div>
+          <div class="project-info">
+            <div class="project-top">
+              <h3 class="project-title">Weather App</h3>
+              <span class="project-status wip">In Progress</span>
+            </div>
+            <p class="project-desc">
+              A weather app that fetches real-time data from an API. 
+              Practised working with fetch, async/await, and dynamic DOM updates.
+            </p>
+            <div class="tech-stack">
+              <span class="tech-tag">HTML</span>
+              <span class="tech-tag">CSS</span>
+              <span class="tech-tag">JavaScript</span>
+              <span class="tech-tag">API</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="btn btn-sm btn-outline">
+                <svg viewBox="0 0 24 24" fill="currentColor" width="14" height="14"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+                GitHub
+              </a>
+              <a href="#" class="btn btn-sm btn-primary">Live Demo →</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       ACHIEVEMENTS SECTION
+       Football + Trinity keyboard + learning milestones
+  =============================================== -->
+  <section id="achievements" class="section section-alt">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">04 — Achievements</span>
+        <h2 class="section-title">Milestones</h2>
+      </div>
+
+      <div class="achievements-grid">
+
+        <!-- Football Achievements -->
+        <div class="achievement-card glass reveal">
+          <div class="ach-icon">⚽</div>
+          <h3 class="ach-title">Football Tournaments</h3>
+          <div class="ach-items">
+            <div class="ach-item">
+              <span class="ach-check">✓</span>
+              <span>Won 2 major school tournaments</span>
+            </div>
+            <div class="ach-item">
+              <span class="ach-check">✓</span>
+              <span>Won 2 local community tournaments</span>
+            </div>
+            <div class="ach-item">
+              <span class="ach-check">✓</span>
+              <span>Represented school at competitive level</span>
+            </div>
+          </div>
+          <p class="ach-desc">
+            Competitive football taught me teamwork, discipline under pressure, 
+            and the value of consistent practice — all directly applied to coding.
+          </p>
+        </div>
+
+        <!-- Trinity Keyboard -->
+        <div class="achievement-card glass reveal delay-1">
+          <div class="ach-icon">🎹</div>
+          <h3 class="ach-title">Trinity Keyboard</h3>
+          <div class="ach-items">
+            <div class="ach-item">
+              <span class="ach-check">✓</span>
+              <span>Completed Grade 1 — Distinction</span>
+            </div>
+            <div class="ach-item">
+              <span class="ach-check">✓</span>
+              <span>Completed Grade 2 — Distinction</span>
+            </div>
+            <div class="ach-item">
+              <span class="ach-check">✓</span>
+              <span>Completed Grade 3 — Distinction</span>
+            </div>
+            <div class="ach-item">
+              <span class="ach-check">✓</span>
+              <span>Completed Grade 4 — Distinction</span>
+            </div>
+          </div>
+          <p class="ach-desc">
+            4 Trinity keyboard grades, all with Distinction. Proof that I can commit 
+            to long-term mastery and perform excellently under assessment pressure.
+          </p>
+        </div>
+
+        <!-- Coding Milestones -->
+        <div class="achievement-card glass reveal delay-2">
+          <div class="ach-icon">💻</div>
+          <h3 class="ach-title">Coding Milestones</h3>
+          <div class="ach-items">
+            <div class="ach-item">
+              <span class="ach-check">✓</span>
+              <span>Built first HTML webpage</span>
+            </div>
+            <div class="ach-item">
+              <span class="ach-check">✓</span>
+              <span>Launched first live project</span>
+            </div>
+            <div class="ach-item">
+              <span class="ach-check">✓</span>
+              <span>Created first GitHub repository</span>
+            </div>
+            <div class="ach-item">
+              <span class="ach-check">✓</span>
+              <span>Built a complete portfolio from scratch</span>
+            </div>
+          </div>
+          <p class="ach-desc">
+            Every milestone is a stepping stone. I document my progress, celebrate 
+            small wins, and stay focused on the bigger goal.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       CURRENT LEARNING SECTION
+       What Paul is actively studying right now
+  =============================================== -->
+  <section id="learning" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">05 — Currently Learning</span>
+        <h2 class="section-title">Always Growing</h2>
+      </div>
+
+      <div class="learning-grid">
+
+        <div class="learning-card glass reveal">
+          <div class="learning-num">01</div>
+          <div class="learning-icon">⚡</div>
+          <h3>JavaScript</h3>
+          <p>Deepening my JS knowledge — DOM, events, async/await, APIs, and modern ES6+ features.</p>
+          <div class="learning-progress">
+            <div class="lp-bar"><div class="lp-fill" style="width: 60%"></div></div>
+            <span>60% complete</span>
+          </div>
+        </div>
+
+        <div class="learning-card glass reveal delay-1">
+          <div class="learning-num">02</div>
+          <div class="learning-icon">📱</div>
+          <h3>Responsive Web Design</h3>
+          <p>Mastering Flexbox, CSS Grid, media queries, and mobile-first design principles.</p>
+          <div class="learning-progress">
+            <div class="lp-bar"><div class="lp-fill" style="width: 75%"></div></div>
+            <span>75% complete</span>
+          </div>
+        </div>
+
+        <div class="learning-card glass reveal delay-2">
+          <div class="learning-num">03</div>
+          <div class="learning-icon">⚛️</div>
+          <h3>React.js</h3>
+          <p>Starting my journey with React — components, props, state, and building dynamic UIs.</p>
+          <div class="learning-progress">
+            <div class="lp-bar"><div class="lp-fill" style="width: 20%"></div></div>
+            <span>20% complete</span>
+          </div>
+        </div>
+
+        <div class="learning-card glass reveal delay-3">
+          <div class="learning-num">04</div>
+          <div class="learning-icon">🎨</div>
+          <h3>UI/UX Design</h3>
+          <p>Learning design principles, colour theory, typography, and how to make interfaces people love.</p>
+          <div class="learning-progress">
+            <div class="lp-bar"><div class="lp-fill" style="width: 40%"></div></div>
+            <span>40% complete</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       CONTACT SECTION
+       Email, social links, and a contact form
+  =============================================== -->
+  <section id="contact" class="section section-alt">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">06 — Contact</span>
+        <h2 class="section-title">Get In Touch</h2>
+        <p class="section-subtitle reveal">
+          I'm always open to connecting, collaborating, or just having a chat about tech and football.
+        </p>
+      </div>
+
+      <div class="contact-grid">
+
+        <!-- Left: contact info -->
+        <div class="contact-info reveal">
+          <div class="contact-item glass">
+            <div class="contact-icon">✉️</div>
+            <div>
+              <p class="ci-label">Email</p>
+              <!-- CUSTOMISE: Replace with your real email -->
+              <a href="mailto:paulenoch.official@gmail.com" class="ci-value">paulenoch.official@gmail.com</a>
+            </div>
+          </div>
+
+          <div class="contact-item glass">
+            <div class="contact-icon">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="22"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+            </div>
+            <div>
+              <p class="ci-label">GitHub</p>
+              <!-- CUSTOMISE: Replace with your real GitHub URL -->
+              <a href="https://github.com/paul-enoch" target="_blank" class="ci-value">github.com/paul-enoch</a>
+            </div>
+          </div>
+
+          <div class="contact-item glass">
+            <div class="contact-icon">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="22"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            </div>
+            <div>
+              <p class="ci-label">LinkedIn</p>
+              <!-- CUSTOMISE: Replace with your real LinkedIn URL -->
+              <a href="https://linkedin.com/in/paul-enoch-777x/" target="_blank" class="ci-value">linkedin.com/in/paul-enoch-777x/</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: contact form -->
+        <div class="contact-form-wrap glass reveal delay-1">
+          <form class="contact-form" id="contact-form">
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input type="text" id="name" placeholder="Your name" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" placeholder="your@email.com" required />
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" rows="5" placeholder="What would you like to say?" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Send Message →</button>
+            <!-- Success message (hidden by default) -->
+            <p class="form-success" id="form-success">
+              ✓ Message sent! I'll get back to you soon.
+            </p>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       FOOTER
+       Simple, clean, modern footer
+  =============================================== -->
+  <footer id="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <p class="footer-name">Paul<span class="dot">.</span></p>
+        <p class="footer-copy">
+          © 2025 Paul. Built with HTML, CSS &amp; JavaScript.
+        </p>
+        <div class="footer-links">
+          <!-- CUSTOMISE: Update these URLs -->
+          <a href="https://github.com/yourhandle" target="_blank" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="20"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+          </a>
+          <a href="https://linkedin.com/in/yourprofile" target="_blank" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="20"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          </a>
+        </div>
+      </div>
+      <p class="footer-quote">"Every expert was once a beginner."</p>
+    </div>
+  </footer>
+
+  <!-- Link JavaScript file -->
+  <script src="script.js"></script>
+</body>
+</html>
